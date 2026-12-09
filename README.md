@@ -7,6 +7,8 @@
 [![MongoDB](https://img.shields.io/badge/Database-MongoDB%20Atlas-47A248?logo=mongodb&logoColor=white)](https://www.mongodb.com/)
 [![Firebase](https://img.shields.io/badge/Auth-Firebase%20Authentication-FFCA28?logo=firebase&logoColor=black)](https://firebase.google.com/)
 [![Python](https://img.shields.io/badge/AI%20Service-FastAPI%20%2B%20Scikit--Learn-009688?logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
+[![Docker](https://img.shields.io/badge/Container-Docker%20Compose-2496ED?logo=docker&logoColor=white)](docker-compose.yml)
+[![CI/CD](https://img.shields.io/badge/CI%2FCD-GitHub%20Actions-2088FF?logo=github-actions&logoColor=white)](.github/workflows/ci.yml)
 
 ---
 
@@ -130,12 +132,13 @@ The system is powered by 9 strongly typed Mongoose models in MongoDB Atlas:
 
 | Layer | Technologies |
 |---|---|
-| **Frontend** | React 19, TypeScript, Vite, Tailwind CSS v4, Zustand, React Router v7, React Hook Form, Zod, Leaflet, Lucide Icons |
+| **Frontend** | React 19, TypeScript, Vite, Tailwind CSS v4, Zustand, React Router v7, React Hook Form, Zod, Leaflet, Lucide Icons, Three.js (`@react-three/fiber`), `@paper-design/shaders-react` |
 | **Backend API** | Node.js, Express 5, TypeScript, Mongoose 9, Firebase Admin SDK, Multer, Cloudinary SDK, Nodemailer, Helmet, CORS, Compression |
 | **AI & Insights Service** | Python 3.11+, FastAPI, Uvicorn, Scikit-learn, Pandas, NumPy, PyMongo |
 | **Database & Cache** | MongoDB Atlas (Geospatial 2dsphere indexes, Atomic Multi-Document Transactions) |
 | **Authentication** | Firebase Authentication (Email/Password & Google OAuth) with backend JWT signature verification |
 | **Media Delivery** | Cloudinary Image CDN with automated resizing and format optimization |
+| **DevOps & API Tooling** | Docker, Docker Compose, Nginx, GitHub Actions CI/CD, Postman Collection & Environment |
 
 ---
 
@@ -275,6 +278,44 @@ uvicorn app:app --reload --port 8000
 ```
 
 Visit **`http://localhost:5173`** in your browser to start shopping!
+
+---
+
+## ✨ Interactive UI, Docker, Postman & CI/CD
+
+### 🎨 Interactive 3D & Shader UI Components
+- **Liquid Metal Brand Emblem** (`frontend/src/components/common/LiquidLogo.tsx`): WebGL `LiquidMetal` shader badge powered by `@paper-design/shaders-react` with automatic SVG fallback.
+- **Interactive 3D Hero Showcase** (`frontend/src/components/common/Hero3DCanvas.tsx`): Pointer-reactive 3D geometric produce emblem powered by `three` and `@react-three/fiber`, toggleable directly from the customer hero banner.
+- **Liquid Glass Surfaces** (`frontend/src/components/common/LiquidGlass.tsx`): Pointer-tracking specular highlights, backdrop blur, and SVG refraction hints for floating pills and interactive cards.
+
+### 🐳 Run with Docker Compose
+Launch the **Backend (`:5000`)**, **Frontend (`:8080`)**, and **AI Service (`:8000`)** in isolated containers with built-in healthchecks:
+
+```bash
+# Ensure backend/.env and ai-service/.env are configured, then run:
+docker compose up --build
+
+# Stop all containers
+docker compose down
+```
+
+- **Backend**: [`backend/Dockerfile`](backend/Dockerfile)
+- **Frontend (Nginx SPA)**: [`frontend/Dockerfile`](frontend/Dockerfile) + [`frontend/nginx.conf`](frontend/nginx.conf)
+- **AI Service**: [`ai-service/Dockerfile`](ai-service/Dockerfile)
+
+### 📮 Postman API Testing
+Import the prebuilt REST API collection and environment directly into Postman:
+- **Collection**: [`docs/postman/LocalGrocery_API.postman_collection.json`](docs/postman/LocalGrocery_API.postman_collection.json)
+- **Environment**: [`docs/postman/LocalGrocery_Local.postman_environment.json`](docs/postman/LocalGrocery_Local.postman_environment.json)
+
+Covers Health Checks, Auth (`/sync`, `/me`), Shops & Geolocation, Categories, Products, Multi-Weight Variant Cart, COD Orders, Addresses, Reviews, Admin, and Shop AI Analytics.
+
+### ⚙️ GitHub Actions CI/CD Pipeline
+Configured in [`.github/workflows/ci.yml`](.github/workflows/ci.yml) to automatically validate every push and pull request to `main`:
+1. **`backend-ci`**: Compiles backend TypeScript (`npm run build`).
+2. **`frontend-ci`**: Runs `oxlint` and verifies Vite + TypeScript production build.
+3. **`ai-service-ci`**: Installs Python dependencies and checks bytecode syntax.
+4. **`docker-verify`**: Builds all three Docker images via Docker Buildx to ensure container readiness.
 
 ---
 

@@ -128,11 +128,11 @@ export const Footer = () => {
             <ul className="space-y-2.5 text-xs font-medium">
               <li className="flex items-center gap-2 text-slate-600 dark:text-[#A7B3C5]">
                 <Phone size={14} className="text-emerald-600 dark:text-[#34D399] shrink-0" />
-                <span>+91 98765 43210</span>
+                <span>+91 6380754818</span>
               </li>
               <li className="flex items-center gap-2 text-slate-600 dark:text-[#A7B3C5]">
                 <Mail size={14} className="text-emerald-600 dark:text-[#34D399] shrink-0" />
-                <span>support@localgrocery.in</span>
+                <span>sundarasamy2005@gmail.com</span>
               </li>
               <li className="pt-2">
                 <Link

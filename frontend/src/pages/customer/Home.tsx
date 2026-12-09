@@ -10,6 +10,8 @@ import { Shop, Product, Category } from '../../types';
 import MainLayout from '../../components/layout/MainLayout';
 import { ProductCardSkeleton } from '../../components/common/ProductCardSkeleton';
 import { ShopCardSkeleton } from '../../components/common/ShopCardSkeleton';
+import { LiquidGlass } from '../../components/common/LiquidGlass';
+import { Hero3DCanvas } from '../../components/common/Hero3DCanvas';
 import {
   ShoppingBag,
   MapPin,
@@ -133,6 +135,7 @@ export const Home = () => {
   // Hero carousel state & Auto-moving animation
   const [heroSlide, setHeroSlide] = useState(0);
   const [isHeroHovered, setIsHeroHovered] = useState(false);
+  const [show3DHero, setShow3DHero] = useState(false);
   const [isSearchFocused, setIsSearchFocused] = useState(false);
 
   // Slider Refs for right-to-left moving products and categories
@@ -422,21 +425,44 @@ export const Home = () => {
                       </div>
                     </div>
 
-                    {/* Right Hero Image */}
+                    {/* Right Hero Image / Interactive 3D Showcase */}
                     <div className="md:col-span-5 relative flex items-center justify-center">
-                      <div className="relative w-full max-w-sm h-36 sm:h-48 md:h-56 flex items-center justify-center">
-                        {/* Handwritten Style Annotation */}
-                        <div className="absolute top-2 left-2 rotate-[-8deg] bg-white/95 dark:bg-[#111827]/95 backdrop-blur-xs px-2.5 py-0.5 rounded-xl shadow-xs border border-slate-100 dark:border-[#2D3748] z-10 hidden sm:block">
+                      <div className="relative w-full max-w-sm h-36 sm:h-48 md:h-56 flex items-center justify-center rounded-2xl sm:rounded-3xl overflow-hidden shadow-md border-2 border-white dark:border-[#2D3748] bg-emerald-950/5 dark:bg-[#0B1220]">
+                        {/* Liquid Glass Annotation Pill */}
+                        <LiquidGlass
+                          variant="pill"
+                          className="absolute top-2.5 left-2.5 z-10 hidden sm:block px-2.5 py-0.5"
+                        >
                           <p className="text-[10px] sm:text-[11px] font-black text-slate-800 dark:text-[#F9FAFB] tracking-wide font-serif italic">
                             {currentSlide.note}
                           </p>
-                        </div>
+                        </LiquidGlass>
 
-                        <img
-                          src={currentSlide.image}
-                          alt={currentSlide.title}
-                          className="w-full h-full object-cover rounded-2xl sm:rounded-3xl shadow-md border-2 border-white dark:border-[#2D3748]"
-                        />
+                        {/* Interactive 3D Toggle Pill */}
+                        <button
+                          type="button"
+                          onClick={() => setShow3DHero((prev) => !prev)}
+                          className="absolute bottom-2.5 right-2.5 z-20 cursor-pointer"
+                          title="Toggle Interactive 3D Showcase"
+                        >
+                          <LiquidGlass
+                            variant="pill"
+                            className="px-3 py-1 flex items-center gap-1.5 text-[11px] font-black text-emerald-900 dark:text-emerald-200 hover:scale-105 transition-transform"
+                          >
+                            <Sparkles size={12} className="text-emerald-600 dark:text-emerald-400" />
+                            <span>{show3DHero ? 'Photo View' : '3D View'}</span>
+                          </LiquidGlass>
+                        </button>
+
+                        {show3DHero ? (
+                          <Hero3DCanvas className="w-full h-full" />
+                        ) : (
+                          <img
+                            src={currentSlide.image}
+                            alt={currentSlide.title}
+                            className="w-full h-full object-cover"
+                          />
+                        )}
                       </div>
                     </div>
                   </div>

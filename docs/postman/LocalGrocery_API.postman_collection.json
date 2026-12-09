@@ -1,0 +1,314 @@
+{
+  "info": {
+    "name": "LocalGrocery Hyper-Local API",
+    "_postman_id": "a7f2c3d4-88e1-4c9b-9102-localgrocery",
+    "description": "Complete REST API collection for LocalGrocery Booking System (Backend Express 5 + FastAPI AI Service). Supports Firebase Bearer authentication, multi-weight cart variants, merchant order fulfillment, and admin analytics.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "auth": {
+    "type": "bearer",
+    "bearer": [
+      {
+        "key": "token",
+        "value": "{{firebaseToken}}",
+        "type": "string"
+      }
+    ]
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:5000"
+    }
+  ],
+  "item": [
+    {
+      "name": "01. Health & System",
+      "item": [
+        {
+          "name": "Backend Health Check",
+          "request": {
+            "auth": { "type": "noauth" },
+            "method": "GET",
+            "url": "{{baseUrl}}/health"
+          }
+        },
+        {
+          "name": "AI Service Health Check",
+          "request": {
+            "auth": { "type": "noauth" },
+            "method": "GET",
+            "url": "{{aiServiceUrl}}/health"
+          }
+        }
+      ]
+    },
+    {
+      "name": "02. Auth",
+      "item": [
+        {
+          "name": "Sync Firebase User",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"name\": \"Demo Customer\",\n  \"role\": \"customer\"\n}"
+            },
+            "url": "{{baseUrl}}/api/auth/sync"
+          }
+        },
+        {
+          "name": "Get Current User (/me)",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/auth/me"
+          }
+        }
+      ]
+    },
+    {
+      "name": "03. Shops & Geolocation",
+      "item": [
+        {
+          "name": "List Nearby Approved Shops",
+          "request": {
+            "auth": { "type": "noauth" },
+            "method": "GET",
+            "url": {
+              "raw": "{{baseUrl}}/api/shops?lat=10.6609&lng=77.0048&radius=15",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "shops"],
+              "query": [
+                { "key": "lat", "value": "10.6609" },
+                { "key": "lng", "value": "77.0048" },
+                { "key": "radius", "value": "15" }
+              ]
+            }
+          }
+        },
+        {
+          "name": "Get Shop By ID",
+          "request": {
+            "auth": { "type": "noauth" },
+            "method": "GET",
+            "url": "{{baseUrl}}/api/shops/{{shopId}}"
+          }
+        },
+        {
+          "name": "Get My Shop (Merchant)",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/shops/my"
+          }
+        },
+        {
+          "name": "Search Location (Nominatim Proxy)",
+          "request": {
+            "auth": { "type": "noauth" },
+            "method": "GET",
+            "url": "{{baseUrl}}/api/shops/location/search?q=Coimbatore"
+          }
+        }
+      ]
+    },
+    {
+      "name": "04. Categories & Products",
+      "item": [
+        {
+          "name": "Get All Categories",
+          "request": {
+            "auth": { "type": "noauth" },
+            "method": "GET",
+            "url": "{{baseUrl}}/api/categories"
+          }
+        },
+        {
+          "name": "Search / Filter Products",
+          "request": {
+            "auth": { "type": "noauth" },
+            "method": "GET",
+            "url": {
+              "raw": "{{baseUrl}}/api/products?limit=20&page=1",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "products"],
+              "query": [
+                { "key": "limit", "value": "20" },
+                { "key": "page", "value": "1" }
+              ]
+            }
+          }
+        },
+        {
+          "name": "Get Product By ID",
+          "request": {
+            "auth": { "type": "noauth" },
+            "method": "GET",
+            "url": "{{baseUrl}}/api/products/{{productId}}"
+          }
+        }
+      ]
+    },
+    {
+      "name": "05. Cart (Multi-Weight Variant Support)",
+      "item": [
+        {
+          "name": "Get Cart",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/cart"
+          }
+        },
+        {
+          "name": "Add Item to Cart",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"productId\": \"{{productId}}\",\n  \"quantity\": 1,\n  \"variantId\": \"500g\",\n  \"variantLabel\": \"500 g\",\n  \"variantPrice\": 65,\n  \"variantOriginalPrice\": 80,\n  \"replaceCart\": false\n}"
+            },
+            "url": "{{baseUrl}}/api/cart/items"
+          }
+        },
+        {
+          "name": "Update Cart Item Quantity",
+          "request": {
+            "method": "PUT",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"quantity\": 2,\n  \"variantId\": \"500g\"\n}"
+            },
+            "url": "{{baseUrl}}/api/cart/items/{{productId}}"
+          }
+        },
+        {
+          "name": "Remove Cart Item",
+          "request": {
+            "method": "DELETE",
+            "url": "{{baseUrl}}/api/cart/items/{{productId}}?variantId=500g"
+          }
+        },
+        {
+          "name": "Clear Cart",
+          "request": {
+            "method": "DELETE",
+            "url": "{{baseUrl}}/api/cart"
+          }
+        }
+      ]
+    },
+    {
+      "name": "06. Orders & Fulfillment",
+      "item": [
+        {
+          "name": "Place COD Order",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"deliveryType\": \"delivery\",\n  \"addressId\": \"{{addressId}}\",\n  \"notes\": \"Call on arrival\"\n}"
+            },
+            "url": "{{baseUrl}}/api/orders"
+          }
+        },
+        {
+          "name": "Get My Orders (Customer)",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/orders/my"
+          }
+        },
+        {
+          "name": "Get Shop Orders (Merchant)",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/orders/shop"
+          }
+        },
+        {
+          "name": "Cancel Order (Customer)",
+          "request": {
+            "method": "PATCH",
+            "url": "{{baseUrl}}/api/orders/{{orderId}}/cancel"
+          }
+        }
+      ]
+    },
+    {
+      "name": "07. Addresses & Reviews",
+      "item": [
+        {
+          "name": "Get Saved Addresses",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/addresses"
+          }
+        },
+        {
+          "name": "Create Delivery Address",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"label\": \"Home\",\n  \"fullName\": \"Sundar\",\n  \"phone\": \"9876543210\",\n  \"street\": \"No. 12, Anna Nagar\",\n  \"city\": \"Pollachi\",\n  \"state\": \"Tamil Nadu\",\n  \"pincode\": \"642001\",\n  \"isDefault\": true\n}"
+            },
+            "url": "{{baseUrl}}/api/addresses"
+          }
+        },
+        {
+          "name": "Get Product Reviews",
+          "request": {
+            "auth": { "type": "noauth" },
+            "method": "GET",
+            "url": "{{baseUrl}}/api/reviews/product/{{productId}}"
+          }
+        }
+      ]
+    },
+    {
+      "name": "08. Admin & AI Insights",
+      "item": [
+        {
+          "name": "Admin Dashboard Stats",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/admin/stats"
+          }
+        },
+        {
+          "name": "Admin List Shops",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/admin/shops"
+          }
+        },
+        {
+          "name": "Shop AI Sales Analytics",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/shop/ai/analytics"
+          }
+        },
+        {
+          "name": "Shop AI Stock Risk",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/shop/ai/stock-risk"
+          }
+        },
+        {
+          "name": "Customer AI Recommendations",
+          "request": {
+            "auth": { "type": "noauth" },
+            "method": "GET",
+            "url": "{{baseUrl}}/api/recommendations"
+          }
+        }
+      ]
+    }
+  ]
+}

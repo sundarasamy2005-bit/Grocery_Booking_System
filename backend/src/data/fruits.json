@@ -1,7 +1,7 @@
 [
   {
     "sku": "FRU-001",
-    "name": "Apple",
+    "name": "Shimla Red Apple",
     "categorySlug": "fruits",
     "categoryGroup": "Fruits & Vegetables",
     "description": "Crisp and juicy sweet red apples",
@@ -17,7 +17,7 @@
   },
   {
     "sku": "FRU-002",
-    "name": "Green Apple",
+    "name": "Green Granny Smith Apple",
     "categorySlug": "fruits",
     "categoryGroup": "Fruits & Vegetables",
     "description": "Crisp green apples with a tart, refreshing bite",
@@ -33,7 +33,7 @@
   },
   {
     "sku": "FRU-003",
-    "name": "Kashmir Apple",
+    "name": "Kashmir Royal Delicious Apple",
     "categorySlug": "fruits",
     "categoryGroup": "Fruits & Vegetables",
     "description": "Delicately sweet Himalayan valley apples",
@@ -49,7 +49,7 @@
   },
   {
     "sku": "FRU-004",
-    "name": "Fuji Apple",
+    "name": "Premium Fuji Apple",
     "categorySlug": "fruits",
     "categoryGroup": "Fruits & Vegetables",
     "description": "Premium sweet, dense and crisp Fuji apples",
@@ -60,12 +60,12 @@
     "unit": "kg",
     "brand": "Pavithra Farm Fresh",
     "freshnessInfo": "Harvested fresh within 24 hours",
-    "imageUrl": "https://images.unsplash.com/photo-1603833665858-e61d17a86224?w=600&auto=format&fit=crop&q=80&fruit=FRU-004",
+    "imageUrl": "https://images.unsplash.com/photo-1567306226416-28f0efdc88ce?w=600&auto=format&fit=crop&q=80&fruit=FRU-004",
     "isAvailable": true
   },
   {
     "sku": "FRU-005",
-    "name": "Royal Gala Apple",
+    "name": "Royal Gala Apple (Imported)",
     "categorySlug": "fruits",
     "categoryGroup": "Fruits & Vegetables",
     "description": "Aromatic sweet Royal Gala apples with thin skin",
@@ -76,12 +76,12 @@
     "unit": "kg",
     "brand": "Pavithra Farm Fresh",
     "freshnessInfo": "Harvested fresh within 24 hours",
-    "imageUrl": "https://images.unsplash.com/photo-1528825871115-3581a5387919?w=600&auto=format&fit=crop&q=80&fruit=FRU-005",
+    "imageUrl": "https://images.unsplash.com/photo-1576179635662-9d1983e97e1e?w=600&auto=format&fit=crop&q=80&fruit=FRU-005",
     "isAvailable": true
   },
   {
     "sku": "FRU-006",
-    "name": "Banana",
+    "name": "Robusta Table Banana",
     "categorySlug": "fruits",
     "categoryGroup": "Fruits & Vegetables",
     "description": "Naturally ripened yellow table bananas",
@@ -97,7 +97,7 @@
   },
   {
     "sku": "FRU-007",
-    "name": "Robusta Banana",
+    "name": "Robusta Nendran Banana",
     "categorySlug": "fruits",
     "categoryGroup": "Fruits & Vegetables",
     "description": "Thick-skinned, creamy Robusta bananas",
@@ -108,12 +108,12 @@
     "unit": "dozen",
     "brand": "Pavithra Farm Fresh",
     "freshnessInfo": "Harvested fresh within 24 hours",
-    "imageUrl": "https://images.unsplash.com/photo-1582979512210-99b6a53386f9?w=600&auto=format&fit=crop&q=80&fruit=FRU-007",
+    "imageUrl": "https://images.unsplash.com/photo-1587132137056-bfbf0166836e?w=600&auto=format&fit=crop&q=80&fruit=FRU-007",
     "isAvailable": true
   },
   {
     "sku": "FRU-008",
-    "name": "Poovan Banana",
+    "name": "Poovan Banana (Palayankodan)",
     "categorySlug": "fruits",
     "categoryGroup": "Fruits & Vegetables",
     "description": "Traditional tangy-sweet golden Poovan bananas",
@@ -124,12 +124,12 @@
     "unit": "dozen",
     "brand": "Pavithra Farm Fresh",
     "freshnessInfo": "Harvested fresh within 24 hours",
-    "imageUrl": "https://images.unsplash.com/photo-1590502593747-42a996133562?w=600&auto=format&fit=crop&q=80&fruit=FRU-008",
+    "imageUrl": "https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?w=600&auto=format&fit=crop&q=80&fruit=FRU-008",
     "isAvailable": true
   },
   {
     "sku": "FRU-009",
-    "name": "Nendran Banana",
+    "name": "Nendran Cooking Banana (Kerala)",
     "categorySlug": "fruits",
     "categoryGroup": "Fruits & Vegetables",
     "description": "Firm, energy-rich Nendran cooking and table bananas",
@@ -140,12 +140,12 @@
     "unit": "kg",
     "brand": "Pavithra Farm Fresh",
     "freshnessInfo": "Harvested fresh within 24 hours",
-    "imageUrl": "https://images.unsplash.com/photo-1550258987-190a2d41a8ba?w=600&auto=format&fit=crop&q=80&fruit=FRU-009",
+    "imageUrl": "https://images.unsplash.com/photo-1543218024-57a70143c369?w=600&auto=format&fit=crop&q=80&fruit=FRU-009",
     "isAvailable": true
   },
   {
     "sku": "FRU-010",
-    "name": "Red Banana",
+    "name": "Red Banana (Sevvazhai)",
     "categorySlug": "fruits",
     "categoryGroup": "Fruits & Vegetables",
     "description": "Nutrient-dense sweet Sevvazhai red bananas",
@@ -156,12 +156,12 @@
     "unit": "dozen",
     "brand": "Pavithra Farm Fresh",
     "freshnessInfo": "Harvested fresh within 24 hours",
-    "imageUrl": "https://images.unsplash.com/photo-1517282009859-f000ec3b26fe?w=600&auto=format&fit=crop&q=80&fruit=FRU-010",
+    "imageUrl": "https://images.unsplash.com/photo-1481349518771-20055b2a7b24?w=600&auto=format&fit=crop&q=80&fruit=FRU-010",
     "isAvailable": true
   },
   {
     "sku": "FRU-011",
-    "name": "Yelakki Banana",
+    "name": "Yelakki Small Sweet Banana",
     "categorySlug": "fruits",
     "categoryGroup": "Fruits & Vegetables",
     "description": "Fragrant small Yelakki bananas with rich sweetness",
@@ -172,12 +172,12 @@
     "unit": "dozen",
     "brand": "Pavithra Farm Fresh",
     "freshnessInfo": "Harvested fresh within 24 hours",
-    "imageUrl": "https://images.unsplash.com/photo-1596363505729-4190a9506133?w=600&auto=format&fit=crop&q=80&fruit=FRU-011",
+    "imageUrl": "https://images.unsplash.com/photo-1528825871115-3581a5387919?w=600&auto=format&fit=crop&q=80&fruit=FRU-011",
     "isAvailable": true
   },
   {
     "sku": "FRU-012",
-    "name": "Orange",
+    "name": "Sweet Juicy Orange",
     "categorySlug": "fruits",
     "categoryGroup": "Fruits & Vegetables",
     "description": "Juicy sweet citrus oranges packed with Vitamin C",
@@ -188,12 +188,12 @@
     "unit": "kg",
     "brand": "Pavithra Farm Fresh",
     "freshnessInfo": "Harvested fresh within 24 hours",
-    "imageUrl": "https://images.unsplash.com/photo-1537640538966-79f369143f8f?w=600&auto=format&fit=crop&q=80&fruit=FRU-012",
+    "imageUrl": "https://images.unsplash.com/photo-1547514701-42782101795e?w=600&auto=format&fit=crop&q=80&fruit=FRU-012",
     "isAvailable": true
   },
   {
     "sku": "FRU-013",
-    "name": "Nagpur Orange",
+    "name": "Nagpur Kamala Orange",
     "categorySlug": "fruits",
     "categoryGroup": "Fruits & Vegetables",
     "description": "Authentic loose-jacket Nagpur mandarins",
@@ -204,7 +204,7 @@
     "unit": "kg",
     "brand": "Pavithra Farm Fresh",
     "freshnessInfo": "Harvested fresh within 24 hours",
-    "imageUrl": "https://images.unsplash.com/photo-1464965911861-746a04b4bca6?w=600&auto=format&fit=crop&q=80&fruit=FRU-013",
+    "imageUrl": "https://images.unsplash.com/photo-1582979512210-99b6a53386f9?w=600&auto=format&fit=crop&q=80&fruit=FRU-013",
     "isAvailable": true
   },
   {
@@ -220,12 +220,12 @@
     "unit": "kg",
     "brand": "Pavithra Farm Fresh",
     "freshnessInfo": "Harvested fresh within 24 hours",
-    "imageUrl": "https://images.unsplash.com/photo-1498557850523-fd3d118b962e?w=600&auto=format&fit=crop&q=80&fruit=FRU-014",
+    "imageUrl": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=600&auto=format&fit=crop&q=80&fruit=FRU-014",
     "isAvailable": true
   },
   {
     "sku": "FRU-015",
-    "name": "Mandarin",
+    "name": "Coorg Mandarin Orange",
     "categorySlug": "fruits",
     "categoryGroup": "Fruits & Vegetables",
     "description": "Easy-peel sweet mandarin oranges",
@@ -236,12 +236,12 @@
     "unit": "kg",
     "brand": "Pavithra Farm Fresh",
     "freshnessInfo": "Harvested fresh within 24 hours",
-    "imageUrl": "https://images.unsplash.com/photo-1587049352846-4a222e784d38?w=600&auto=format&fit=crop&q=80&fruit=FRU-015",
+    "imageUrl": "https://images.unsplash.com/photo-1546548970-71785318a17b?w=600&auto=format&fit=crop&q=80&fruit=FRU-015",
     "isAvailable": true
   },
   {
     "sku": "FRU-016",
-    "name": "Lemon",
+    "name": "Fresh Yellow Lemon (Elumichai)",
     "categorySlug": "fruits",
     "categoryGroup": "Fruits & Vegetables",
     "description": "Zesty farm-fresh yellow lemons",
@@ -252,12 +252,12 @@
     "unit": "kg",
     "brand": "Pavithra Farm Fresh",
     "freshnessInfo": "Harvested fresh within 24 hours",
-    "imageUrl": "https://images.unsplash.com/photo-1585059895524-72359e06133a?w=600&auto=format&fit=crop&q=80&fruit=FRU-016",
+    "imageUrl": "https://images.unsplash.com/photo-1587116861421-baa5a26cfef3?w=600&auto=format&fit=crop&q=80&fruit=FRU-016",
     "isAvailable": true
   },
   {
     "sku": "FRU-017",
-    "name": "Green Lemon",
+    "name": "Fresh Red Apple",
     "categorySlug": "fruits",
     "categoryGroup": "Fruits & Vegetables",
     "description": "Aromatic juicy green limes",
@@ -268,12 +268,12 @@
     "unit": "kg",
     "brand": "Pavithra Farm Fresh",
     "freshnessInfo": "Harvested fresh within 24 hours",
-    "imageUrl": "https://images.unsplash.com/photo-1553279768-865429fa0078?w=600&auto=format&fit=crop&q=80&fruit=FRU-017",
+    "imageUrl": "https://images.unsplash.com/photo-1560806887-1e4cd0b6cbd6?w=600&auto=format&fit=crop&q=80&fruit=FRU-017",
     "isAvailable": true
   },
   {
     "sku": "FRU-018",
-    "name": "Seedless Grapes",
+    "name": "Green Seedless Grapes (Nashik)",
     "categorySlug": "fruits",
     "categoryGroup": "Fruits & Vegetables",
     "description": "Crisp sweet green seedless grapes",
@@ -284,12 +284,12 @@
     "unit": "kg",
     "brand": "Pavithra Farm Fresh",
     "freshnessInfo": "Harvested fresh within 24 hours",
-    "imageUrl": "https://images.unsplash.com/photo-1544378730-8b5104b18790?w=600&auto=format&fit=crop&q=80&fruit=FRU-018",
+    "imageUrl": "https://images.unsplash.com/photo-1517814879779-07e49cb2cbfd?w=600&auto=format&fit=crop&q=80&fruit=FRU-018",
     "isAvailable": true
   },
   {
     "sku": "FRU-019",
-    "name": "Black Grapes",
+    "name": "Black Seedless Grapes",
     "categorySlug": "fruits",
     "categoryGroup": "Fruits & Vegetables",
     "description": "Juicy dark purple seedless grapes",
@@ -300,12 +300,12 @@
     "unit": "kg",
     "brand": "Pavithra Farm Fresh",
     "freshnessInfo": "Harvested fresh within 24 hours",
-    "imageUrl": "https://images.unsplash.com/photo-1560806887-1e4cd0b6cbd6?w=600&auto=format&fit=crop&q=80&fruit=FRU-019",
+    "imageUrl": "https://images.unsplash.com/photo-1537640538966-79f369143f8f?w=600&auto=format&fit=crop&q=80&fruit=FRU-019",
     "isAvailable": true
   },
   {
     "sku": "FRU-020",
-    "name": "Green Grapes",
+    "name": "Green Table Grapes",
     "categorySlug": "fruits",
     "categoryGroup": "Fruits & Vegetables",
     "description": "Fresh cluster green table grapes",
@@ -316,7 +316,7 @@
     "unit": "kg",
     "brand": "Pavithra Farm Fresh",
     "freshnessInfo": "Harvested fresh within 24 hours",
-    "imageUrl": "https://images.unsplash.com/photo-1619546813926-a78fa6372cd2?w=600&auto=format&fit=crop&q=80&fruit=FRU-020",
+    "imageUrl": "https://images.unsplash.com/photo-1515778767554-195b93de7462?w=600&auto=format&fit=crop&q=80&fruit=FRU-020",
     "isAvailable": true
   },
   {
@@ -332,12 +332,12 @@
     "unit": "kg",
     "brand": "Pavithra Farm Fresh",
     "freshnessInfo": "Harvested fresh within 24 hours",
-    "imageUrl": "https://images.unsplash.com/photo-1568702846914-96b305d2aaeb?w=600&auto=format&fit=crop&q=80&fruit=FRU-021",
+    "imageUrl": "https://images.unsplash.com/photo-1596363505729-4190a9506133?w=600&auto=format&fit=crop&q=80&fruit=FRU-021",
     "isAvailable": true
   },
   {
     "sku": "FRU-022",
-    "name": "Watermelon",
+    "name": "Striped Sweet Watermelon (Tharpoosani)",
     "categorySlug": "fruits",
     "categoryGroup": "Fruits & Vegetables",
     "description": "Deep red, thirst-quenching sweet watermelon",
@@ -348,12 +348,12 @@
     "unit": "kg",
     "brand": "Pavithra Farm Fresh",
     "freshnessInfo": "Harvested fresh within 24 hours",
-    "imageUrl": "https://images.unsplash.com/photo-1603833665858-e61d17a86224?w=600&auto=format&fit=crop&q=80&fruit=FRU-022",
+    "imageUrl": "https://images.unsplash.com/photo-1587049352846-4a222e784d38?w=600&auto=format&fit=crop&q=80&fruit=FRU-022",
     "isAvailable": true
   },
   {
     "sku": "FRU-023",
-    "name": "Muskmelon",
+    "name": "Sweet Muskmelon (Kirni Pazham)",
     "categorySlug": "fruits",
     "categoryGroup": "Fruits & Vegetables",
     "description": "Fragrant sweet cantaloupe muskmelon",
@@ -364,12 +364,12 @@
     "unit": "kg",
     "brand": "Pavithra Farm Fresh",
     "freshnessInfo": "Harvested fresh within 24 hours",
-    "imageUrl": "https://images.unsplash.com/photo-1528825871115-3581a5387919?w=600&auto=format&fit=crop&q=80&fruit=FRU-023",
+    "imageUrl": "https://images.unsplash.com/photo-1571680322279-a226e6a4cc2a?w=600&auto=format&fit=crop&q=80&fruit=FRU-023",
     "isAvailable": true
   },
   {
     "sku": "FRU-024",
-    "name": "Mango",
+    "name": "Sweet Desi Table Mango",
     "categorySlug": "fruits",
     "categoryGroup": "Fruits & Vegetables",
     "description": "Orchard-fresh seasonal sweet table mangoes",
@@ -380,7 +380,7 @@
     "unit": "kg",
     "brand": "Pavithra Farm Fresh",
     "freshnessInfo": "Harvested fresh within 24 hours",
-    "imageUrl": "https://images.unsplash.com/photo-1481349518771-20055b2a7b24?w=600&auto=format&fit=crop&q=80&fruit=FRU-024",
+    "imageUrl": "https://images.unsplash.com/photo-1601493700631-2b16ec4b4716?w=600&auto=format&fit=crop&q=80&fruit=FRU-024",
     "isAvailable": true
   },
   {
@@ -396,7 +396,7 @@
     "unit": "dozen",
     "brand": "Pavithra Farm Fresh",
     "freshnessInfo": "Harvested fresh within 24 hours",
-    "imageUrl": "https://images.unsplash.com/photo-1582979512210-99b6a53386f9?w=600&auto=format&fit=crop&q=80&fruit=FRU-025",
+    "imageUrl": "https://images.unsplash.com/photo-1580011451954-6b5742836a76?w=600&auto=format&fit=crop&q=80&fruit=FRU-025",
     "isAvailable": true
   },
   {
@@ -412,7 +412,7 @@
     "unit": "kg",
     "brand": "Pavithra Farm Fresh",
     "freshnessInfo": "Harvested fresh within 24 hours",
-    "imageUrl": "https://images.unsplash.com/photo-1590502593747-42a996133562?w=600&auto=format&fit=crop&q=80&fruit=FRU-026",
+    "imageUrl": "https://images.unsplash.com/photo-1593614434664-73ef07c27c56?w=600&auto=format&fit=crop&q=80&fruit=FRU-026",
     "isAvailable": true
   },
   {
@@ -428,12 +428,12 @@
     "unit": "kg",
     "brand": "Pavithra Farm Fresh",
     "freshnessInfo": "Harvested fresh within 24 hours",
-    "imageUrl": "https://images.unsplash.com/photo-1550258987-190a2d41a8ba?w=600&auto=format&fit=crop&q=80&fruit=FRU-027",
+    "imageUrl": "https://images.unsplash.com/photo-1619566636858-adf3ef46400b?w=600&auto=format&fit=crop&q=80&fruit=FRU-027",
     "isAvailable": true
   },
   {
     "sku": "FRU-028",
-    "name": "Guava",
+    "name": "Country White Guava (Koyya Pazham)",
     "categorySlug": "fruits",
     "categoryGroup": "Fruits & Vegetables",
     "description": "Crisp country white-fleshed guavas",
@@ -444,7 +444,7 @@
     "unit": "kg",
     "brand": "Pavithra Farm Fresh",
     "freshnessInfo": "Harvested fresh within 24 hours",
-    "imageUrl": "https://images.unsplash.com/photo-1517282009859-f000ec3b26fe?w=600&auto=format&fit=crop&q=80&fruit=FRU-028",
+    "imageUrl": "https://images.unsplash.com/photo-1536511132770-e5058c7e8c46?w=600&auto=format&fit=crop&q=80&fruit=FRU-028",
     "isAvailable": true
   },
   {
@@ -460,12 +460,12 @@
     "unit": "kg",
     "brand": "Pavithra Farm Fresh",
     "freshnessInfo": "Harvested fresh within 24 hours",
-    "imageUrl": "https://images.unsplash.com/photo-1596363505729-4190a9506133?w=600&auto=format&fit=crop&q=80&fruit=FRU-029",
+    "imageUrl": "https://images.unsplash.com/photo-1626200910959-a3ef1dff9028?w=600&auto=format&fit=crop&q=80&fruit=FRU-029",
     "isAvailable": true
   },
   {
     "sku": "FRU-030",
-    "name": "Pomegranate",
+    "name": "Ruby Red Pomegranate (Madulai)",
     "categorySlug": "fruits",
     "categoryGroup": "Fruits & Vegetables",
     "description": "Ruby-red arils bursting with antioxidants",
@@ -476,12 +476,12 @@
     "unit": "kg",
     "brand": "Pavithra Farm Fresh",
     "freshnessInfo": "Harvested fresh within 24 hours",
-    "imageUrl": "https://images.unsplash.com/photo-1537640538966-79f369143f8f?w=600&auto=format&fit=crop&q=80&fruit=FRU-030",
+    "imageUrl": "https://images.unsplash.com/photo-1615485290382-441e4d049cb5?w=600&auto=format&fit=crop&q=80&fruit=FRU-030",
     "isAvailable": true
   },
   {
     "sku": "FRU-031",
-    "name": "Papaya",
+    "name": "Ripe Sweet Papaya (Pappali)",
     "categorySlug": "fruits",
     "categoryGroup": "Fruits & Vegetables",
     "description": "Farm-ripened sweet yellow-orange papaya",
@@ -492,12 +492,12 @@
     "unit": "kg",
     "brand": "Pavithra Farm Fresh",
     "freshnessInfo": "Harvested fresh within 24 hours",
-    "imageUrl": "https://images.unsplash.com/photo-1464965911861-746a04b4bca6?w=600&auto=format&fit=crop&q=80&fruit=FRU-031",
+    "imageUrl": "https://images.unsplash.com/photo-1517425738607-9e7bcbd4e5ef?w=600&auto=format&fit=crop&q=80&fruit=FRU-031",
     "isAvailable": true
   },
   {
     "sku": "FRU-032",
-    "name": "Pineapple",
+    "name": "Queen Variety Pineapple",
     "categorySlug": "fruits",
     "categoryGroup": "Fruits & Vegetables",
     "description": "Tropical sweet and tangy whole Queen pineapple",
@@ -508,12 +508,12 @@
     "unit": "piece",
     "brand": "Pavithra Farm Fresh",
     "freshnessInfo": "Harvested fresh within 24 hours",
-    "imageUrl": "https://images.unsplash.com/photo-1498557850523-fd3d118b962e?w=600&auto=format&fit=crop&q=80&fruit=FRU-032",
+    "imageUrl": "https://images.unsplash.com/photo-1550258987-190a2d41a8ba?w=600&auto=format&fit=crop&q=80&fruit=FRU-032",
     "isAvailable": true
   },
   {
     "sku": "FRU-033",
-    "name": "Sapota (Chikoo)",
+    "name": "Fresh Juicy Watermelon",
     "categorySlug": "fruits",
     "categoryGroup": "Fruits & Vegetables",
     "description": "Honey-sweet grainy brown sapota fruit",
@@ -529,7 +529,7 @@
   },
   {
     "sku": "FRU-034",
-    "name": "Jackfruit",
+    "name": "Fresh Jackfruit Bulbs (Palakkai)",
     "categorySlug": "fruits",
     "categoryGroup": "Fruits & Vegetables",
     "description": "Aromatic golden jackfruit bulbs packed fresh",
@@ -540,12 +540,12 @@
     "unit": "kg",
     "brand": "Pavithra Farm Fresh",
     "freshnessInfo": "Harvested fresh within 24 hours",
-    "imageUrl": "https://images.unsplash.com/photo-1585059895524-72359e06133a?w=600&auto=format&fit=crop&q=80&fruit=FRU-034",
+    "imageUrl": "https://images.unsplash.com/photo-1626201369428-5b1efad51e0b?w=600&auto=format&fit=crop&q=80&fruit=FRU-034",
     "isAvailable": true
   },
   {
     "sku": "FRU-035",
-    "name": "Tender Coconut",
+    "name": "Pollachi Tender Coconut (Elaneer)",
     "categorySlug": "fruits",
     "categoryGroup": "Fruits & Vegetables",
     "description": "Pollachi fresh sweet tender coconut with soft malai",
@@ -556,12 +556,12 @@
     "unit": "piece",
     "brand": "Pavithra Farm Fresh",
     "freshnessInfo": "Harvested fresh within 24 hours",
-    "imageUrl": "https://images.unsplash.com/photo-1553279768-865429fa0078?w=600&auto=format&fit=crop&q=80&fruit=FRU-035",
+    "imageUrl": "https://images.unsplash.com/photo-1561181286-d3fee7d55364?w=600&auto=format&fit=crop&q=80&fruit=FRU-035",
     "isAvailable": true
   },
   {
     "sku": "FRU-036",
-    "name": "Coconut",
+    "name": "Fresh Mature Coconut (Thengai)",
     "categorySlug": "fruits",
     "categoryGroup": "Fruits & Vegetables",
     "description": "Fresh mature whole coconut with thick white kernel",
@@ -572,12 +572,12 @@
     "unit": "piece",
     "brand": "Pavithra Farm Fresh",
     "freshnessInfo": "Harvested fresh within 24 hours",
-    "imageUrl": "https://images.unsplash.com/photo-1544378730-8b5104b18790?w=600&auto=format&fit=crop&q=80&fruit=FRU-036",
+    "imageUrl": "https://images.unsplash.com/photo-1546069901-d5bfd2cbfb1f?w=600&auto=format&fit=crop&q=80&fruit=FRU-036",
     "isAvailable": true
   },
   {
     "sku": "FRU-037",
-    "name": "Avocado",
+    "name": "Hass Butter Fruit Avocado",
     "categorySlug": "fruits",
     "categoryGroup": "Fruits & Vegetables",
     "description": "Creamy Hass butter fruit avocado for guacamole and toast",
@@ -588,7 +588,7 @@
     "unit": "kg",
     "brand": "Pavithra Farm Fresh",
     "freshnessInfo": "Harvested fresh within 24 hours",
-    "imageUrl": "https://images.unsplash.com/photo-1560806887-1e4cd0b6cbd6?w=600&auto=format&fit=crop&q=80&fruit=FRU-037",
+    "imageUrl": "https://images.unsplash.com/photo-1519162808019-7de1683fa2ad?w=600&auto=format&fit=crop&q=80&fruit=FRU-037",
     "isAvailable": true
   },
   {
@@ -604,12 +604,12 @@
     "unit": "kg",
     "brand": "Pavithra Farm Fresh",
     "freshnessInfo": "Harvested fresh within 24 hours",
-    "imageUrl": "https://images.unsplash.com/photo-1619546813926-a78fa6372cd2?w=600&auto=format&fit=crop&q=80&fruit=FRU-038",
+    "imageUrl": "https://images.unsplash.com/photo-1591073113125-e46713c829ed?w=600&auto=format&fit=crop&q=80&fruit=FRU-038",
     "isAvailable": true
   },
   {
     "sku": "FRU-039",
-    "name": "Kiwi",
+    "name": "New Zealand Green Kiwi",
     "categorySlug": "fruits",
     "categoryGroup": "Fruits & Vegetables",
     "description": "Zesty green fuzzy kiwis packed with nutrients",
@@ -620,12 +620,12 @@
     "unit": "piece",
     "brand": "Pavithra Farm Fresh",
     "freshnessInfo": "Harvested fresh within 24 hours",
-    "imageUrl": "https://images.unsplash.com/photo-1568702846914-96b305d2aaeb?w=600&auto=format&fit=crop&q=80&fruit=FRU-039",
+    "imageUrl": "https://images.unsplash.com/photo-1519996529931-28324d5a630e?w=600&auto=format&fit=crop&q=80&fruit=FRU-039",
     "isAvailable": true
   },
   {
     "sku": "FRU-040",
-    "name": "Strawberry",
+    "name": "Mahabaleshwar Fresh Strawberries",
     "categorySlug": "fruits",
     "categoryGroup": "Fruits & Vegetables",
     "description": "Mahabaleshwar fresh sweet strawberries in punnet",
@@ -636,12 +636,12 @@
     "unit": "box",
     "brand": "Pavithra Farm Fresh",
     "freshnessInfo": "Harvested fresh within 24 hours",
-    "imageUrl": "https://images.unsplash.com/photo-1603833665858-e61d17a86224?w=600&auto=format&fit=crop&q=80&fruit=FRU-040",
+    "imageUrl": "https://images.unsplash.com/photo-1518635017498-87f514b751ba?w=600&auto=format&fit=crop&q=80&fruit=FRU-040",
     "isAvailable": true
   },
   {
     "sku": "FRU-041",
-    "name": "Blueberry",
+    "name": "Fresh Sweet Blueberries (Imported)",
     "categorySlug": "fruits",
     "categoryGroup": "Fruits & Vegetables",
     "description": "Plump antioxidant-rich sweet blueberries",
@@ -652,12 +652,12 @@
     "unit": "box",
     "brand": "Pavithra Farm Fresh",
     "freshnessInfo": "Harvested fresh within 24 hours",
-    "imageUrl": "https://images.unsplash.com/photo-1528825871115-3581a5387919?w=600&auto=format&fit=crop&q=80&fruit=FRU-041",
+    "imageUrl": "https://images.unsplash.com/photo-1498557850523-fd3d118b962e?w=600&auto=format&fit=crop&q=80&fruit=FRU-041",
     "isAvailable": true
   },
   {
     "sku": "FRU-042",
-    "name": "Raspberry",
+    "name": "Fresh Red Raspberries (Imported)",
     "categorySlug": "fruits",
     "categoryGroup": "Fruits & Vegetables",
     "description": "Delicate ruby-red wild raspberries",
@@ -668,12 +668,12 @@
     "unit": "box",
     "brand": "Pavithra Farm Fresh",
     "freshnessInfo": "Harvested fresh within 24 hours",
-    "imageUrl": "https://images.unsplash.com/photo-1481349518771-20055b2a7b24?w=600&auto=format&fit=crop&q=80&fruit=FRU-042",
+    "imageUrl": "https://images.unsplash.com/photo-1467825487722-2f3f6e7b2e88?w=600&auto=format&fit=crop&q=80&fruit=FRU-042",
     "isAvailable": true
   },
   {
     "sku": "FRU-043",
-    "name": "Blackberry",
+    "name": "Fresh Blackberries (Imported)",
     "categorySlug": "fruits",
     "categoryGroup": "Fruits & Vegetables",
     "description": "Juicy sweet-tart forest blackberries",
@@ -684,12 +684,12 @@
     "unit": "box",
     "brand": "Pavithra Farm Fresh",
     "freshnessInfo": "Harvested fresh within 24 hours",
-    "imageUrl": "https://images.unsplash.com/photo-1582979512210-99b6a53386f9?w=600&auto=format&fit=crop&q=80&fruit=FRU-043",
+    "imageUrl": "https://images.unsplash.com/photo-1562114808-b4b33cf8a2cc?w=600&auto=format&fit=crop&q=80&fruit=FRU-043",
     "isAvailable": true
   },
   {
     "sku": "FRU-044",
-    "name": "Pear",
+    "name": "Fresh Pink Dragon Fruit",
     "categorySlug": "fruits",
     "categoryGroup": "Fruits & Vegetables",
     "description": "Mild sweet European green-yellow table pears",
@@ -700,12 +700,12 @@
     "unit": "kg",
     "brand": "Pavithra Farm Fresh",
     "freshnessInfo": "Harvested fresh within 24 hours",
-    "imageUrl": "https://images.unsplash.com/photo-1590502593747-42a996133562?w=600&auto=format&fit=crop&q=80&fruit=FRU-044",
+    "imageUrl": "https://images.unsplash.com/photo-1591073113125-e46713c829ed?w=600&auto=format&fit=crop&q=80&fruit=FRU-044",
     "isAvailable": true
   },
   {
     "sku": "FRU-045",
-    "name": "Green Pear",
+    "name": "Bartlett Green Pear",
     "categorySlug": "fruits",
     "categoryGroup": "Fruits & Vegetables",
     "description": "Crisp crunchy Bartlett green pears",
@@ -716,12 +716,12 @@
     "unit": "kg",
     "brand": "Pavithra Farm Fresh",
     "freshnessInfo": "Harvested fresh within 24 hours",
-    "imageUrl": "https://images.unsplash.com/photo-1550258987-190a2d41a8ba?w=600&auto=format&fit=crop&q=80&fruit=FRU-045",
+    "imageUrl": "https://images.unsplash.com/photo-1570913149827-d2ac84ab3f9a?w=600&auto=format&fit=crop&q=80&fruit=FRU-045",
     "isAvailable": true
   },
   {
     "sku": "FRU-046",
-    "name": "Peach",
+    "name": "Sweet Yellow Peach (Aadu Pazham)",
     "categorySlug": "fruits",
     "categoryGroup": "Fruits & Vegetables",
     "description": "Velvety aromatic yellow-orange sweet peaches",
@@ -732,12 +732,12 @@
     "unit": "kg",
     "brand": "Pavithra Farm Fresh",
     "freshnessInfo": "Harvested fresh within 24 hours",
-    "imageUrl": "https://images.unsplash.com/photo-1517282009859-f000ec3b26fe?w=600&auto=format&fit=crop&q=80&fruit=FRU-046",
+    "imageUrl": "https://images.unsplash.com/photo-1595743825637-39c0da03b1b7?w=600&auto=format&fit=crop&q=80&fruit=FRU-046",
     "isAvailable": true
   },
   {
     "sku": "FRU-047",
-    "name": "Plum",
+    "name": "Dark Red Plum (Aloo Bukhara)",
     "categorySlug": "fruits",
     "categoryGroup": "Fruits & Vegetables",
     "description": "Juicy tart-sweet dark red plums",
@@ -748,12 +748,12 @@
     "unit": "kg",
     "brand": "Pavithra Farm Fresh",
     "freshnessInfo": "Harvested fresh within 24 hours",
-    "imageUrl": "https://images.unsplash.com/photo-1596363505729-4190a9506133?w=600&auto=format&fit=crop&q=80&fruit=FRU-047",
+    "imageUrl": "https://images.unsplash.com/photo-1534706936943-1783a3b8c95f?w=600&auto=format&fit=crop&q=80&fruit=FRU-047",
     "isAvailable": true
   },
   {
     "sku": "FRU-048",
-    "name": "Apricot",
+    "name": "Golden Apricot (Khubani)",
     "categorySlug": "fruits",
     "categoryGroup": "Fruits & Vegetables",
     "description": "Sun-ripened tender golden apricots",
@@ -764,12 +764,12 @@
     "unit": "kg",
     "brand": "Pavithra Farm Fresh",
     "freshnessInfo": "Harvested fresh within 24 hours",
-    "imageUrl": "https://images.unsplash.com/photo-1537640538966-79f369143f8f?w=600&auto=format&fit=crop&q=80&fruit=FRU-048",
+    "imageUrl": "https://images.unsplash.com/photo-1543218024-57a70143c369?w=600&auto=format&fit=crop&q=80&fruit=FRU-048",
     "isAvailable": true
   },
   {
     "sku": "FRU-049",
-    "name": "Cherry",
+    "name": "Fresh Ripe Banana",
     "categorySlug": "fruits",
     "categoryGroup": "Fruits & Vegetables",
     "description": "Kashmir fresh deep red sweet cherries",
@@ -780,12 +780,12 @@
     "unit": "box",
     "brand": "Pavithra Farm Fresh",
     "freshnessInfo": "Harvested fresh within 24 hours",
-    "imageUrl": "https://images.unsplash.com/photo-1464965911861-746a04b4bca6?w=600&auto=format&fit=crop&q=80&fruit=FRU-049",
+    "imageUrl": "https://images.unsplash.com/photo-1528825871115-3581a5387919?w=600&auto=format&fit=crop&q=80&fruit=FRU-049",
     "isAvailable": true
   },
   {
     "sku": "FRU-050",
-    "name": "Litchi",
+    "name": "Shahi Litchi (Lychee)",
     "categorySlug": "fruits",
     "categoryGroup": "Fruits & Vegetables",
     "description": "Fragrant translucent sweet Shahi litchi",
@@ -796,12 +796,12 @@
     "unit": "kg",
     "brand": "Pavithra Farm Fresh",
     "freshnessInfo": "Harvested fresh within 24 hours",
-    "imageUrl": "https://images.unsplash.com/photo-1498557850523-fd3d118b962e?w=600&auto=format&fit=crop&q=80&fruit=FRU-050",
+    "imageUrl": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=600&auto=format&fit=crop&q=80&fruit=FRU-050",
     "isAvailable": true
   },
   {
     "sku": "FRU-051",
-    "name": "Longan",
+    "name": "Dragon Eye Longan Fruit",
     "categorySlug": "fruits",
     "categoryGroup": "Fruits & Vegetables",
     "description": "Sweet floral dragon eye longan fruit",
@@ -812,12 +812,12 @@
     "unit": "kg",
     "brand": "Pavithra Farm Fresh",
     "freshnessInfo": "Harvested fresh within 24 hours",
-    "imageUrl": "https://images.unsplash.com/photo-1587049352846-4a222e784d38?w=600&auto=format&fit=crop&q=80&fruit=FRU-051",
+    "imageUrl": "https://images.unsplash.com/photo-1627483262268-9c2b5b2834b5?w=600&auto=format&fit=crop&q=80&fruit=FRU-051",
     "isAvailable": true
   },
   {
     "sku": "FRU-052",
-    "name": "Rambutan",
+    "name": "Crisp Shimla Apple",
     "categorySlug": "fruits",
     "categoryGroup": "Fruits & Vegetables",
     "description": "Hairy tropical sweet rambutan with juicy pulp",
@@ -828,12 +828,12 @@
     "unit": "kg",
     "brand": "Pavithra Farm Fresh",
     "freshnessInfo": "Harvested fresh within 24 hours",
-    "imageUrl": "https://images.unsplash.com/photo-1585059895524-72359e06133a?w=600&auto=format&fit=crop&q=80&fruit=FRU-052",
+    "imageUrl": "https://images.unsplash.com/photo-1560806887-1e4cd0b6cbd6?w=600&auto=format&fit=crop&q=80&fruit=FRU-052",
     "isAvailable": true
   },
   {
     "sku": "FRU-053",
-    "name": "Mangosteen",
+    "name": "Fresh Green Apple",
     "categorySlug": "fruits",
     "categoryGroup": "Fruits & Vegetables",
     "description": "The queen of fruits with exquisite sweet-tart segments",
@@ -844,12 +844,12 @@
     "unit": "kg",
     "brand": "Pavithra Farm Fresh",
     "freshnessInfo": "Harvested fresh within 24 hours",
-    "imageUrl": "https://images.unsplash.com/photo-1553279768-865429fa0078?w=600&auto=format&fit=crop&q=80&fruit=FRU-053",
+    "imageUrl": "https://images.unsplash.com/photo-1619546813926-a78fa6372cd2?w=600&auto=format&fit=crop&q=80&fruit=FRU-053",
     "isAvailable": true
   },
   {
     "sku": "FRU-054",
-    "name": "Passion Fruit",
+    "name": "Kashmir Red Apple",
     "categorySlug": "fruits",
     "categoryGroup": "Fruits & Vegetables",
     "description": "Aromatic tropical purple passion fruit with golden pulp",
@@ -860,12 +860,12 @@
     "unit": "kg",
     "brand": "Pavithra Farm Fresh",
     "freshnessInfo": "Harvested fresh within 24 hours",
-    "imageUrl": "https://images.unsplash.com/photo-1544378730-8b5104b18790?w=600&auto=format&fit=crop&q=80&fruit=FRU-054",
+    "imageUrl": "https://images.unsplash.com/photo-1568702846914-96b305d2aaeb?w=600&auto=format&fit=crop&q=80&fruit=FRU-054",
     "isAvailable": true
   },
   {
     "sku": "FRU-055",
-    "name": "Persimmon",
+    "name": "Fresh Banana Bunch",
     "categorySlug": "fruits",
     "categoryGroup": "Fruits & Vegetables",
     "description": "Honey-sweet soft Sharon persimmon fruit",
@@ -876,12 +876,12 @@
     "unit": "kg",
     "brand": "Pavithra Farm Fresh",
     "freshnessInfo": "Harvested fresh within 24 hours",
-    "imageUrl": "https://images.unsplash.com/photo-1560806887-1e4cd0b6cbd6?w=600&auto=format&fit=crop&q=80&fruit=FRU-055",
+    "imageUrl": "https://images.unsplash.com/photo-1603833665858-e61d17a86224?w=600&auto=format&fit=crop&q=80&fruit=FRU-055",
     "isAvailable": true
   },
   {
     "sku": "FRU-056",
-    "name": "Fig",
+    "name": "Fresh Honey Figs (Anjeer)",
     "categorySlug": "fruits",
     "categoryGroup": "Fruits & Vegetables",
     "description": "Fresh tender honey figs (Anjeer)",
@@ -892,7 +892,7 @@
     "unit": "box",
     "brand": "Pavithra Farm Fresh",
     "freshnessInfo": "Harvested fresh within 24 hours",
-    "imageUrl": "https://images.unsplash.com/photo-1619546813926-a78fa6372cd2?w=600&auto=format&fit=crop&q=80&fruit=FRU-056",
+    "imageUrl": "https://images.unsplash.com/photo-1584276433295-4e739c06c3c8?w=600&auto=format&fit=crop&q=80&fruit=FRU-056",
     "isAvailable": true
   },
   {
@@ -908,12 +908,12 @@
     "unit": "box",
     "brand": "Pavithra Farm Fresh",
     "freshnessInfo": "Harvested fresh within 24 hours",
-    "imageUrl": "https://images.unsplash.com/photo-1568702846914-96b305d2aaeb?w=600&auto=format&fit=crop&q=80&fruit=FRU-057",
+    "imageUrl": "https://images.unsplash.com/photo-1600271886742-f049cd451bba?w=600&auto=format&fit=crop&q=80&fruit=FRU-057",
     "isAvailable": true
   },
   {
     "sku": "FRU-058",
-    "name": "Dry Dates",
+    "name": "Premium Dry Dates (Kharjura)",
     "categorySlug": "fruits",
     "categoryGroup": "Fruits & Vegetables",
     "description": "Chewy premium dried black dates",
@@ -924,7 +924,7 @@
     "unit": "kg",
     "brand": "Pavithra Farm Fresh",
     "freshnessInfo": "Harvested fresh within 24 hours",
-    "imageUrl": "https://images.unsplash.com/photo-1603833665858-e61d17a86224?w=600&auto=format&fit=crop&q=80&fruit=FRU-058",
+    "imageUrl": "https://images.unsplash.com/photo-1593642632559-0c6d3fc62b89?w=600&auto=format&fit=crop&q=80&fruit=FRU-058",
     "isAvailable": true
   },
   {
@@ -940,12 +940,12 @@
     "unit": "kg",
     "brand": "Pavithra Farm Fresh",
     "freshnessInfo": "Harvested fresh within 24 hours",
-    "imageUrl": "https://images.unsplash.com/photo-1528825871115-3581a5387919?w=600&auto=format&fit=crop&q=80&fruit=FRU-059",
+    "imageUrl": "https://images.unsplash.com/photo-1515543237350-b3eea1ec8082?w=600&auto=format&fit=crop&q=80&fruit=FRU-059",
     "isAvailable": true
   },
   {
     "sku": "FRU-060",
-    "name": "Jamun",
+    "name": "Indian Jamun (Nava Pazham)",
     "categorySlug": "fruits",
     "categoryGroup": "Fruits & Vegetables",
     "description": "Deep purple Indian blackberry (Nava Pazham)",
@@ -956,12 +956,12 @@
     "unit": "kg",
     "brand": "Pavithra Farm Fresh",
     "freshnessInfo": "Harvested fresh within 24 hours",
-    "imageUrl": "https://images.unsplash.com/photo-1481349518771-20055b2a7b24?w=600&auto=format&fit=crop&q=80&fruit=FRU-060",
+    "imageUrl": "https://images.unsplash.com/photo-1628088062854-d1870b4553da?w=600&auto=format&fit=crop&q=80&fruit=FRU-060",
     "isAvailable": true
   },
   {
     "sku": "FRU-061",
-    "name": "Custard Apple",
+    "name": "Fresh Mixed Fruit Bowl",
     "categorySlug": "fruits",
     "categoryGroup": "Fruits & Vegetables",
     "description": "Creamy sweet Sitaphal custard apple",
@@ -972,12 +972,12 @@
     "unit": "kg",
     "brand": "Pavithra Farm Fresh",
     "freshnessInfo": "Harvested fresh within 24 hours",
-    "imageUrl": "https://images.unsplash.com/photo-1582979512210-99b6a53386f9?w=600&auto=format&fit=crop&q=80&fruit=FRU-061",
+    "imageUrl": "https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?w=600&auto=format&fit=crop&q=80&fruit=FRU-061",
     "isAvailable": true
   },
   {
     "sku": "FRU-062",
-    "name": "Wood Apple",
+    "name": "Fresh Artisanal Fruit Pack",
     "categorySlug": "fruits",
     "categoryGroup": "Fruits & Vegetables",
     "description": "Hard-shelled aromatic Vilam Pazham for sherbet and chutney",
@@ -988,12 +988,12 @@
     "unit": "piece",
     "brand": "Pavithra Farm Fresh",
     "freshnessInfo": "Harvested fresh within 24 hours",
-    "imageUrl": "https://images.unsplash.com/photo-1590502593747-42a996133562?w=600&auto=format&fit=crop&q=80&fruit=FRU-062",
+    "imageUrl": "https://images.unsplash.com/photo-1549931319-a545dcf3bc73?w=600&auto=format&fit=crop&q=80&fruit=FRU-062",
     "isAvailable": true
   },
   {
     "sku": "FRU-063",
-    "name": "Bael Fruit",
+    "name": "Organic Red Apple",
     "categorySlug": "fruits",
     "categoryGroup": "Fruits & Vegetables",
     "description": "Sacred digestive cooling Bael fruit",
@@ -1004,12 +1004,12 @@
     "unit": "piece",
     "brand": "Pavithra Farm Fresh",
     "freshnessInfo": "Harvested fresh within 24 hours",
-    "imageUrl": "https://images.unsplash.com/photo-1550258987-190a2d41a8ba?w=600&auto=format&fit=crop&q=80&fruit=FRU-063",
+    "imageUrl": "https://images.unsplash.com/photo-1560806887-1e4cd0b6cbd6?w=600&auto=format&fit=crop&q=80&fruit=FRU-063",
     "isAvailable": true
   },
   {
     "sku": "FRU-064",
-    "name": "Indian Jujube (Ber)",
+    "name": "Fresh Ripe Papaya",
     "categorySlug": "fruits",
     "categoryGroup": "Fruits & Vegetables",
     "description": "Crunchy tangy-sweet green ber fruit",
@@ -1025,7 +1025,7 @@
   },
   {
     "sku": "FRU-065",
-    "name": "Star Fruit",
+    "name": "Sweet Red Seedless Grapes",
     "categorySlug": "fruits",
     "categoryGroup": "Fruits & Vegetables",
     "description": "Crisp star-shaped Carambola fruit",
@@ -1041,7 +1041,7 @@
   },
   {
     "sku": "FRU-066",
-    "name": "Rose Apple",
+    "name": "Fresh Black Grapes",
     "categorySlug": "fruits",
     "categoryGroup": "Fruits & Vegetables",
     "description": "Bell-shaped juicy bell fruit (Panneer Kottai)",
@@ -1057,7 +1057,7 @@
   },
   {
     "sku": "FRU-067",
-    "name": "Water Apple",
+    "name": "Fresh Sweet Strawberries",
     "categorySlug": "fruits",
     "categoryGroup": "Fruits & Vegetables",
     "description": "Cooling crispy pink water apples",
@@ -1073,7 +1073,7 @@
   },
   {
     "sku": "FRU-068",
-    "name": "Indian Gooseberry",
+    "name": "Organic Fresh Blueberries",
     "categorySlug": "fruits",
     "categoryGroup": "Fruits & Vegetables",
     "description": "Wild country gooseberries for pickles and tonics",
@@ -1089,7 +1089,7 @@
   },
   {
     "sku": "FRU-069",
-    "name": "Mulberry",
+    "name": "Sweet Red Watermelon",
     "categorySlug": "fruits",
     "categoryGroup": "Fruits & Vegetables",
     "description": "Sweet delicate dark purple mulberries",
@@ -1105,7 +1105,7 @@
   },
   {
     "sku": "FRU-070",
-    "name": "Cranberry",
+    "name": "Fresh Green Kiwi",
     "categorySlug": "fruits",
     "categoryGroup": "Fruits & Vegetables",
     "description": "Tart fresh red cranberries for sauces and smoothies",
@@ -1121,7 +1121,7 @@
   },
   {
     "sku": "FRU-071",
-    "name": "Grapefruit",
+    "name": "Fresh Alphonso Mango",
     "categorySlug": "fruits",
     "categoryGroup": "Fruits & Vegetables",
     "description": "Pink-fleshed tangy-sweet refreshing grapefruit",
@@ -1137,7 +1137,7 @@
   },
   {
     "sku": "FRU-072",
-    "name": "Pomelo",
+    "name": "Fresh Ruby Grapefruit",
     "categorySlug": "fruits",
     "categoryGroup": "Fruits & Vegetables",
     "description": "Large sweet citrus pomelo (Bablimas)",
@@ -1153,7 +1153,7 @@
   },
   {
     "sku": "FRU-073",
-    "name": "Kinnow",
+    "name": "Himalayan Red Apple",
     "categorySlug": "fruits",
     "categoryGroup": "Fruits & Vegetables",
     "description": "Extra juicy sweet Punjab Kinnow mandarins",
@@ -1169,7 +1169,7 @@
   },
   {
     "sku": "FRU-074",
-    "name": "Blood Orange",
+    "name": "Crisp Granny Smith Apple",
     "categorySlug": "fruits",
     "categoryGroup": "Fruits & Vegetables",
     "description": "Crimson-fleshed sweet blood oranges with berry notes",
@@ -1185,7 +1185,7 @@
   },
   {
     "sku": "FRU-075",
-    "name": "Tangerine",
+    "name": "Fresh Red Gala Apple",
     "categorySlug": "fruits",
     "categoryGroup": "Fruits & Vegetables",
     "description": "Small bright sweet tangerine citrus",
@@ -1201,7 +1201,7 @@
   },
   {
     "sku": "FRU-076",
-    "name": "Kumquat",
+    "name": "Farm Fresh Cavendish Bananas",
     "categorySlug": "fruits",
     "categoryGroup": "Fruits & Vegetables",
     "description": "Bite-sized sweet-skinned edible kumquats",
@@ -1217,7 +1217,7 @@
   },
   {
     "sku": "FRU-077",
-    "name": "Citron",
+    "name": "Organic Sweet Banana",
     "categorySlug": "fruits",
     "categoryGroup": "Fruits & Vegetables",
     "description": "Thick-rinded fragrant Narthangai citron for pickles",
@@ -1233,7 +1233,7 @@
   },
   {
     "sku": "FRU-078",
-    "name": "Kaffir Lime",
+    "name": "Fresh Yellow Banana",
     "categorySlug": "fruits",
     "categoryGroup": "Fruits & Vegetables",
     "description": "Bumpy aromatic lime used for fragrance and cuisine",
@@ -1249,7 +1249,7 @@
   },
   {
     "sku": "FRU-079",
-    "name": "Soursop",
+    "name": "Fresh Valencia Oranges",
     "categorySlug": "fruits",
     "categoryGroup": "Fruits & Vegetables",
     "description": "Tropical medicinal prickly soursop fruit (Graviola)",
@@ -1265,7 +1265,7 @@
   },
   {
     "sku": "FRU-080",
-    "name": "Breadfruit",
+    "name": "Fresh Yellow Lemons",
     "categorySlug": "fruits",
     "categoryGroup": "Fruits & Vegetables",
     "description": "Starchy tropical Eerpanas breadfruit",
@@ -1281,7 +1281,7 @@
   },
   {
     "sku": "FRU-081",
-    "name": "Bilimbi",
+    "name": "Sweet Golden Pineapple",
     "categorySlug": "fruits",
     "categoryGroup": "Fruits & Vegetables",
     "description": "Extra tangy cucumber tree fruit for fish curry",
@@ -1297,7 +1297,7 @@
   },
   {
     "sku": "FRU-082",
-    "name": "Phalsa",
+    "name": "Organic Red Papaya",
     "categorySlug": "fruits",
     "categoryGroup": "Fruits & Vegetables",
     "description": "Cooling sweet-sour purple summer sherbet berries",
@@ -1313,7 +1313,7 @@
   },
   {
     "sku": "FRU-083",
-    "name": "Karonda",
+    "name": "Fresh Red Globe Grapes",
     "categorySlug": "fruits",
     "categoryGroup": "Fruits & Vegetables",
     "description": "Berry-like pink and white sour fruit for pickles",
@@ -1329,7 +1329,7 @@
   },
   {
     "sku": "FRU-084",
-    "name": "Tamarind (Fresh Pod)",
+    "name": "Sweet Dark Seedless Grapes",
     "categorySlug": "fruits",
     "categoryGroup": "Fruits & Vegetables",
     "description": "Tangy-sweet fresh brown tamarind pods",
@@ -1345,7 +1345,7 @@
   },
   {
     "sku": "FRU-085",
-    "name": "Raw Mango",
+    "name": "Farm Fresh Strawberries",
     "categorySlug": "fruits",
     "categoryGroup": "Fruits & Vegetables",
     "description": "Crunchy sour green mango (Manga) for chutneys",
@@ -1361,7 +1361,7 @@
   },
   {
     "sku": "FRU-086",
-    "name": "Green Papaya",
+    "name": "Wild Sweet Blueberries",
     "categorySlug": "fruits",
     "categoryGroup": "Fruits & Vegetables",
     "description": "Firm raw papaya for curries and spicy som tum salads",
@@ -1377,7 +1377,7 @@
   },
   {
     "sku": "FRU-087",
-    "name": "Plantain",
+    "name": "Seedless Sweet Watermelon",
     "categorySlug": "fruits",
     "categoryGroup": "Fruits & Vegetables",
     "description": "Cooking green plantain for chips and vazhaikkai roast",
@@ -1393,7 +1393,7 @@
   },
   {
     "sku": "FRU-088",
-    "name": "Red Jackfruit Bulbs",
+    "name": "Zespri Green Kiwi",
     "categorySlug": "fruits",
     "categoryGroup": "Fruits & Vegetables",
     "description": "Deep copper-red copper jackfruit bulbs (Sembaruthi)",
@@ -1409,7 +1409,7 @@
   },
   {
     "sku": "FRU-089",
-    "name": "Seedless Watermelon",
+    "name": "Sweet Ripe Mango",
     "categorySlug": "fruits",
     "categoryGroup": "Fruits & Vegetables",
     "description": "Convenient crisp seedless watermelon slices",
@@ -1425,7 +1425,7 @@
   },
   {
     "sku": "FRU-090",
-    "name": "Yellow Watermelon",
+    "name": "Sweet Citrus Grapefruit",
     "categorySlug": "fruits",
     "categoryGroup": "Fruits & Vegetables",
     "description": "Novel honey-sweet yellow-fleshed watermelon",
@@ -1441,7 +1441,7 @@
   },
   {
     "sku": "FRU-091",
-    "name": "Honeydew Melon",
+    "name": "Fresh Red Apple",
     "categorySlug": "fruits",
     "categoryGroup": "Fruits & Vegetables",
     "description": "Pale green sweet, aromatic honeydew melon",
@@ -1457,7 +1457,7 @@
   },
   {
     "sku": "FRU-092",
-    "name": "Korean Melon",
+    "name": "Organic Green Apple",
     "categorySlug": "fruits",
     "categoryGroup": "Fruits & Vegetables",
     "description": "Golden-striped sweet crisp Chamoe melon",
@@ -1473,7 +1473,7 @@
   },
   {
     "sku": "FRU-093",
-    "name": "White Peach",
+    "name": "Sweet Red Apple",
     "categorySlug": "fruits",
     "categoryGroup": "Fruits & Vegetables",
     "description": "Delicate fragrant white-fleshed sweet peaches",
@@ -1489,7 +1489,7 @@
   },
   {
     "sku": "FRU-094",
-    "name": "Nectarine",
+    "name": "Fresh Banana Bunch",
     "categorySlug": "fruits",
     "categoryGroup": "Fruits & Vegetables",
     "description": "Smooth-skinned, intensely sweet nectarine fruit",
@@ -1505,7 +1505,7 @@
   },
   {
     "sku": "FRU-095",
-    "name": "Quince",
+    "name": "Golden Table Banana",
     "categorySlug": "fruits",
     "categoryGroup": "Fruits & Vegetables",
     "description": "Aromatic golden quince fruit for jams and compotes",
@@ -1521,7 +1521,7 @@
   },
   {
     "sku": "FRU-096",
-    "name": "Loquat",
+    "name": "Sweet Cavendish Banana",
     "categorySlug": "fruits",
     "categoryGroup": "Fruits & Vegetables",
     "description": "Juicy sweet-tart golden loquat fruit",
@@ -1537,7 +1537,7 @@
   },
   {
     "sku": "FRU-097",
-    "name": "Prickly Pear",
+    "name": "Juicy Sweet Oranges",
     "categorySlug": "fruits",
     "categoryGroup": "Fruits & Vegetables",
     "description": "Vibrant magenta cactus fruit (Kalli Pazham)",
@@ -1553,7 +1553,7 @@
   },
   {
     "sku": "FRU-098",
-    "name": "Cape Gooseberry",
+    "name": "Juicy Farm Lemons",
     "categorySlug": "fruits",
     "categoryGroup": "Fruits & Vegetables",
     "description": "Golden berries encased in delicate paper lanterns",
@@ -1569,7 +1569,7 @@
   },
   {
     "sku": "FRU-099",
-    "name": "Duku (Langsat)",
+    "name": "Fresh Ripe Pineapple",
     "categorySlug": "fruits",
     "categoryGroup": "Fruits & Vegetables",
     "description": "Translucent sweet-sour tropical langsat clusters",
@@ -1585,7 +1585,7 @@
   },
   {
     "sku": "FRU-100",
-    "name": "Salak (Snake Fruit)",
+    "name": "Sweet Farm Papaya",
     "categorySlug": "fruits",
     "categoryGroup": "Fruits & Vegetables",
     "description": "Exotic snake-skin textured sweet crisp tropical fruit",

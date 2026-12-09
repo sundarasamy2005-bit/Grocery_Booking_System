@@ -8,6 +8,7 @@ import { useFavoriteStore } from '../../store/favoriteStore';
 import { HeaderSearch } from '../common/HeaderSearch';
 import { CartDrawer } from '../common/CartDrawer';
 import { ThemeToggle } from '../common/ThemeToggle';
+import { LiquidLogo } from '../common/LiquidLogo';
 import {
   ShoppingBag,
   LogOut,
@@ -312,10 +313,10 @@ export const Navbar = () => {
         {/* Main Header Row */}
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center justify-between h-16 sm:h-20 gap-3 sm:gap-6">
-            {/* Logo: Logo Icon hidden on Android/Mobile view, shown on Desktop */}
+            {/* Logo: Logo Icon hidden on Android/Mobile view, shown on Desktop with LiquidMetal shader */}
             <Link to="/" className="flex items-center gap-2.5 shrink-0 group">
-              <div className="hidden sm:flex items-center justify-center h-10 w-10 rounded-2xl bg-emerald-600 dark:bg-emerald-500 text-white shadow-md shadow-emerald-600/20 group-hover:scale-105 transition-all duration-200">
-                <ShoppingBag className="h-5 w-5" />
+              <div className="hidden sm:flex">
+                <LiquidLogo size={40} />
               </div>
               <div className="flex flex-col">
                 <span className="font-black text-xl text-slate-900 dark:text-[#F9FAFB] tracking-tight leading-none flex items-center gap-1">
